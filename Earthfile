@@ -1,5 +1,5 @@
 VERSION 0.8
-FROM golang:1.26-alpine
+FROM golang:1.27-alpine
 WORKDIR /kontrolplane
 
 deps:
